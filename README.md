@@ -6,7 +6,7 @@ This project is a Customer Segmentation Dashboard developed using Python, Pandas
 
 The project analyzes customer demographic and purchasing behavior and divides customers into meaningful groups based on their income, spending score, purchase frequency, and average order value.
 
-## Objective
+## Objective 
 
 The main objective of this project is to identify different customer segments and help businesses understand customer behavior.
 
